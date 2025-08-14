@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Working with Input</title>
+</head>
+<body>
+    <!--Working With input tag-->
+    <input type="text" id="name" placeholder="Enter Your Name" value="">
+
+    <button type="submit" onClick="submitValue()">Submit</button>
+
+    <h1 id="output">Show me update data</h1>
+
+</body>
+</html>
+
+<script>
+ 
+    function submitValue(){
+        //store the value in variable like here
+      let name = document.getElementById("name").value;
+      console.log(name);
+       // here we call the inner text name 
+      document.getElementById("output").innerText = name;
+    }
+
+</script>

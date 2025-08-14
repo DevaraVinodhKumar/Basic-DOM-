@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Replace Names and Remove</title>
+</head>
+<body>
+    <h1 id="firstname">Lord</h1>
+    <div id="lastname">Shiva</div>
+    <p id="fullname">Cristiano Ronaldo</p>
+    <hr>
+    <button onClick="setFirstName()">FirstName</button>
+    <button onClick="setSecondName()">SecondName</button>
+    <button onClick="setFullName()">FullName</button>
+    <button onClick="removeAllData()">RemoveNames</button>
+</body>
+</html>
+
+<script>
+    function setFirstName(){
+        let firstname = document.getElementById("firstname").innerText = "Vinod";
+        console.log(firstname);
+    }
+    function setSecondName(){
+        let lastname = document.getElementById("lastname").innerText = "Kumar";
+        console.log(lastname);
+    }
+    function setFullName(){
+        let fullname = document.getElementById("fullname").innerText = "Devara Vinodh Kumar";
+        console.log(fullname);
+    }
+    function removeAllData(){
+        let firstname = document.getElementById("firstname").innerText = "Lord";
+        console.log(firstname);
+        let lastname = document.getElementById("lastname").innerText = "Shiva";
+        console.log(lastname);
+        let fullname = document.getElementById("fullname").innerText = "Cristiano Ronaldo";
+        console.log(fullname);
+    }
+</script>
+

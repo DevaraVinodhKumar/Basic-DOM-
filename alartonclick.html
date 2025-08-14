@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alert Message</title>
+</head>
+<body>
+    <input type="text" id="name" value="">
+    <select name="" id="gender">
+        <option value="">----</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+    </select>
+    <input type="text" name="email" id="email" value="">
+    <input type="text" name="mobile" id="mobile" value="">
+    <hr>
+    <button onClick="showName()">Name</button>
+    <button onClick="showGender()">Gender</button>
+    <button onClick="showEmail()">Email</button>
+    <button onClick="showMobile()">Mobile</button>
+</body>
+</html>
+<script>
+
+    function showName(){
+        let name = alert(document.getElementById("name").value);
+        console.log(name)
+    }
+    function showGender(){
+        let gender = alert(document.getElementById("gender").value);
+        console.log(gender)
+    }
+    function showEmail(){
+        let email = alert(document.getElementById("email").value);
+        console.log(email)
+    }
+    function showMobile(){
+        let mobile = alert(document.getElementById("mobile").value);
+        console.log(mobile)
+    }
+
+
+</script>

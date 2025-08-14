@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnClick Example2</title>
+    <style>
+        h1{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="teks">TeksAcademy</h1>
+    <button id="btn" onClick="completeFunction()">Mark as Complete</button>
+</body>
+</html>
+
+<script>
+    document.getElementById("teks").style.backgroundColor = "yellow";
+
+    function completeFunction(){
+        document.getElementById("btn").style.backgroundColor = "red";
+        document.getElementById("btn").innerText = "completed";
+        document.getElementById("btn").style.color = "white";
+        document.getElementById("btn").style.fontSize = "25px";
+        document.getElementById("btn").style.borderColor = "yellow";
+    }
+</script>
